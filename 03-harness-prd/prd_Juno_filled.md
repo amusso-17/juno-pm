@@ -21,8 +21,6 @@ RocketShip PMs need this handled: Juno transforms raw signals into a structured,
 
 **Required sources, and exclusions**
 
-Sources:
-
 Raw Signals: unstructured inputs from user interviews, support tickets, executive emails, sales call notes and engineering discussions, used to identify and extract actionable requests.
 
 RocketShip Product Strategy One-Pager: the company's strategic direction, business objectives and prioritisation framework (P0–P3), used to assess strategic alignment and recommend priorities.

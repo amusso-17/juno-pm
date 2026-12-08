@@ -9,8 +9,8 @@ _____
 
 ## What it demonstrates
 
-_The one flow this prototype proves._
-
+AI can automatically create a dashboard to inform stakeholders about the status of their requests.
+This dashboard is creating Automation, Insight, Customization.
 _____
 
 ## Debrief

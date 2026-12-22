@@ -66,12 +66,19 @@ flag_for_review(request_id, reason) — WRITE — Highlight uncertainties or mis
 **Deliberate omissions**
 
 approve_priority() - Final prioritisation remains a human PM decision.
+
 delete_request() - Prevent accidental loss of stakeholder requests.
+
 modify_roadmap() - Strategic roadmap decisions require human approval.
+
 assign_engineering_resources() - Resource allocation remains with engineering leadership.
+
 commit_delivery_date() - Prevent unauthorised commitments to stakeholders.
+
 close_request()	- Require human validation before resolving requests.
+
 modify_source_documents() -	Preserve the integrity of original information.
+
 
 ## 03 Loop · AI Costs & Latency
 

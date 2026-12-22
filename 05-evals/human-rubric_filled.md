@@ -24,7 +24,9 @@
 
 ## Pass bar
 
-An average reviewer score of at least 4 out of 5 on each scaled question, and a pass on every Yes/No question. Adding also an overall target of at least 90% of sampled outputs passing, with zero deal-breaker failures for Juno to be released..
+An average reviewer score of at least 4 out of 5 on each scaled question, and a pass on every Yes/No question. 
+
+For Juno to be released we are targeting at least 90% of sampled outputs passing, with zero deal-breaker failures.
 
 **Fails outright, whatever the average:**
 

@@ -65,29 +65,13 @@ flag_for_review(request_id, reason) — WRITE — Highlight uncertainties or mis
 
 **Deliberate omissions**
 
-read_sources(source_id) — READ — Access authorised documents and data sources.
-
-synthesise_signals(raw_signals) — DRAFT — Transform unstructured signals into clear, actionable requests.
-
-identify_requester(request) — READ — Identify the person, team or stakeholder requesting the fix or improvement.
-
-identify_duplicates(request, existing_requests) — READ — Detect duplicate or related requests.
-
-consolidate_requests(request_ids) — WRITE — Merge related requests into a single entry.
-
-categorise_request(request_id, type) — DRAFT — Classify requests by type (bug, feature request, improvement or technical debt).
-
-assign_request_id(request) — WRITE — Generate a unique identifier for tracking purposes.
-
-suggest_priority(request_id, strategy, commercial_context, technical_constraints) — DRAFT — Recommend a priority (P0–P3) based on strategic alignment, customer impact, commercial value and technical constraints.
-
-explain_priority(request_id, rationale) — DRAFT — Document the reasoning behind the recommended priority.
-
-rank_requests(request_list) — DRAFT — Order requests by recommended priority.
-
-update_dashboard(request_list) — WRITE — Create and maintain the structured request list, providing stakeholders with visibility into their requests and current status.
-
-flag_for_review(request_id, reason) — WRITE — Highlight uncertainties or missing information that require manual PM input.
+approve_priority() - Final prioritisation remains a human PM decision.
+delete_request() - Prevent accidental loss of stakeholder requests.
+modify_roadmap() - Strategic roadmap decisions require human approval.
+assign_engineering_resources() - Resource allocation remains with engineering leadership.
+commit_delivery_date() - Prevent unauthorised commitments to stakeholders.
+close_request()	- Require human validation before resolving requests.
+modify_source_documents() -	Preserve the integrity of original information.
 
 ## 03 Loop · AI Costs & Latency
 

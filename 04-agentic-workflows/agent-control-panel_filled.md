@@ -22,7 +22,7 @@ identify_requester(request) — READ — For each id returns the name of a perso
 
 **Confidence Thresholds** (Verification):
 
-High confidence posts on its own. Medium confidence goes to a reviewer first. Low confidence waits for PM approval.
+High-confidence outputs may be posted automatically when the proposed action is permitted and all mandatory verification checkpoints are satisfied. Medium-confidence outputs require reviewer validation, while low-confidence outputs require PM approval. No confidence level can override an action's permission boundaries or a failed verification checkpoint.
 
 **North Star** (Context):
 
@@ -32,7 +32,7 @@ Always go back to the source and add reference to the source in the provided lis
 
 **Agency Permission:**
 
-The agent can create and update issues/improvements in the table, except for the State field and any fields reserved for product decisions or approvals.
+The agent can create and update non-decision-related fields of issues and improvements in the dashboard, subject to confidence thresholds and mandatory verification checkpoints. Existing request states and fields reserved for product decisions or approvals cannot be modified by the agent.
 
 When creating a new issue, the agent must use the predefined initial state. When updating an existing issue, it must preserve its current state.
 
@@ -46,7 +46,7 @@ Agency Permission takes precedence over confidence thresholds and automatic post
 
 **Access Control:**
 
-The agent will act on my behalf and will follow the same permission accesses I have with my username when it comes to read documents and conversations. Even if I have the permission to access a source, never include in the the table information that have the "confidential" label on it.
+The agent inherits the user's read permissions for authorised documents and conversations. Information may only be displayed in the dashboard to users authorised to access it. Information labelled confidential must never be included in the dashboard, even if the agent has permission to access the original source.
 
 **Fallback Protocols:**
 

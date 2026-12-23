@@ -14,7 +14,7 @@ RocketShip PMs need this handled: Juno transforms raw signals into a structured,
 | 02 Tools | read_sources(source_id) — READ — Access authorised documents and data sources. |
 | 03 Loop | Ceiling: 3 loops. Juno must stop earlier if all validation criteria are met. |
 | 04 Memory | Memory is maintained at the request level, retaining previously submitted topics, descriptions, unique request IDs and associated… |
-| 05 Permissions | read auto · draft auto · write confirm · send blocked |
+| 05 Permissions | read auto · draft auto · write conditional · send blocked |
 | 06 Verification | Every request must have all mandatory fields populated with consistent, verifiable information supported by the authorised source… |
 
 ## 01 Context · Data Requirements
@@ -23,7 +23,7 @@ RocketShip PMs need this handled: Juno transforms raw signals into a structured,
 
 Raw Signals: unstructured inputs from user interviews, support tickets, executive emails, sales call notes and engineering discussions, used to identify and extract actionable requests.
 
-RocketShip Product Strategy One-Pager: the company's strategic direction, business objectives and prioritisation framework (P0–P3), used to assess strategic alignment and recommend priorities.
+RocketShip Product Strategy One-Pager: the company's strategic direction, business objectives and prioritisation framework (P0–P4), used to assess strategic alignment and recommend priorities.
 
 RocketShip Sales Pipeline Snapshot: commercial context, including at-risk renewals, sales blockers and expansion opportunities, used to assess business impact and commercial urgency.
 
@@ -53,13 +53,13 @@ categorise_request(request_id, type) — DRAFT — Classify requests by type (bu
 
 assign_request_id(request) — WRITE — Generate a unique identifier for tracking purposes.
 
-suggest_priority(request_id, strategy, commercial_context, technical_constraints) — DRAFT — Recommend a priority (P0–P3) based on strategic alignment, customer impact, commercial value and technical constraints.
+suggest_priority(request_id, strategy, commercial_context, technical_constraints) — DRAFT — Recommend a priority (P0–P4) based on strategic alignment, customer impact, commercial value and technical constraints.
 
 explain_priority(request_id, rationale) — DRAFT — Document the reasoning behind the recommended priority.
 
 rank_requests(request_list) — DRAFT — Order requests by recommended priority.
 
-update_dashboard(request_list) — WRITE — Create and maintain the structured request list, providing stakeholders with visibility into their requests and current status.
+update_dashboard(request_list) — WRITE — Create and maintain non-decision-related fields in the structured request list, subject to permissions, confidence thresholds and mandatory verification checkpoints. Preserve existing PM-approved decisions and request states.
 
 flag_for_review(request_id, reason) — WRITE — Highlight uncertainties or missing information that require manual PM input.
 
@@ -110,16 +110,16 @@ When a duplicate or related request is identified, Juno updates the existing ent
 |---|---|
 | read | auto |
 | draft | auto |
-| write | confirm |
+| write | conditional |
 | send | blocked |
 
 **Justification**
 
 Reads are auto because accessing and analysing authorised documents does not modify source data or create downstream consequences. Drafts are auto because synthesising signals, categorising requests, recommending priorities and ranking them are reversible actions that do not constitute final product decisions.
 
-Writes require confirmation because creating or updating the shared dashboard, consolidating duplicates and modifying existing request entries affect information visible to other stakeholders. Incorrect changes are reversible but could create confusion or misaligned expectations.
+Writes are conditional because creating or updating shared dashboard entries and consolidating duplicates affect information visible to other stakeholders. High-confidence writes may be performed automatically when the action is permitted and all mandatory verification checkpoints are satisfied. Medium-confidence writes require reviewer validation, while low-confidence writes require PM approval. No write may override an existing PM-approved decision or change an existing request state.
 
-Sends are blocked because Juno is not authorised to create actual tickets, assign work to engineering teams, communicate delivery commitments or make final prioritisation decisions. These actions have wider organisational consequences and must remain under human ownership.
+Sends are blocked because Juno is not authorised to send messages, create engineering tickets, assign work to engineering teams or communicate delivery commitments. Final prioritisation decisions, changes to existing request states and roadmap decisions are also prohibited and remain under human ownership.
 
 ## 06 Verification · AI Testing & Measurement
 
@@ -129,7 +129,7 @@ Every request must have all mandatory fields populated with consistent, verifiab
 
 **Failure behaviour**
 
-If any information is missing, unclear or cannot be verified, Juno flags the affected request, specifies which fields are incomplete, explains why and requests manual input from the PM. It never invents information or makes unsupported assumptions to pass the verification check. Unverified requests remain visible in the list, clearly labelled “Requires PM Review”, rather than being silently excluded.
+If any information is missing, unclear or cannot be verified, Juno flags the affected request, specifies which fields are incomplete, explains why and requests manual input from the PM. It never invents information or makes unsupported assumptions to pass the verification check. Unverified requests remain visible in a PM-only review queue, clearly labelled “Requires PM Review”, rather than being silently excluded. They must not be published to the stakeholder-facing dashboard until all mandatory verification checkpoints have been satisfied.
 
 ## Eval plan
 

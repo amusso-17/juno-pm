@@ -3,7 +3,7 @@
 > Module 2 · Prototype the Idea Worth Building. The working build that tests your idea, made with your build tool of choice.
 
 ## Prototype link
-https://lovable.dev/preview/dopjcZHtxf8D2EvAeBGcyjj6nfyfPM9S
+https://lovable.dev/preview/CxyPsa4x0EQQ1At5xds4DuyrDKPAu1iO (expires in 7 days)
 
 ## Prompt
 Build a prototype of Juno's "Backlog Status" dashboard. Juno is an internal AI tool that helps a Product Manager. Here, Juno automatically builds and keeps up to date a dashboard the sales team can check for themselves, so the PM no longer has to manually update each sales person on their requests.

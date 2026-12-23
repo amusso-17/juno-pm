@@ -3,7 +3,8 @@
 > Module 2 · Prototype the Idea Worth Building. The working build that tests your idea, made with your build tool of choice.
 
 ## Prototype link
-https://lovable.dev/preview/CxyPsa4x0EQQ1At5xds4DuyrDKPAu1iO (expires in 7 days)
+
+https://junopmangelaprototype.lovable.app
 
 ## Prompt
 

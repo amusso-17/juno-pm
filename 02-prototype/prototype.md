@@ -62,11 +62,19 @@ Keep all existing features from the original dashboard:
 - Polished shadcn/ui design with clear visual hierarchy, keyboard accessibility, and responsive layout.
 
 ## What it demonstrates
-This prototype shows how Juno takes the job of keeping sales updated on their backlog requests off the PM's plate. Today the PM does this by hand: confirming each request was seen, explaining why it got its priority, and rewriting timeline updates after every grooming session, usually in response to a spiraling Slack thread mid-sprint. In the prototype, Juno builds and maintains a shared dashboard that shows every request's type, priority, acknowledgement date, status and development timeline, along with a short, plain-language note on why each item is prioritised the way it is. The idea is mainly Automation: status updates that used to take the PM time now happen on their own, and the PM just shares one link instead of answering each rep one by one. It's backed up by Personalization: the same screen changes depending on who's looking, so when Gina opens it she sees the full backlog with her own requests highlighted, and can find her answer without asking anyone.
+The prototype demonstrates how Juno supports the end-to-end management of stakeholder feedback, from AI-assisted request identification, summarisation and prioritisation to human review and backlog integration.
+
+It showcases two core experiences: a PM Triage & Review View, where PMs can review AI-generated requests, inspect prioritisation rationale, assess customer impact, evaluate suggested solutions, approve requests and initiate Jira ticket creation; and a Stakeholder Dashboard, where internal stakeholders can independently track the acknowledgement, priority, status and development timeline of their requests.
+
+The prototype illustrates how Juno reduces manual PM workload, improves stakeholder transparency and minimises unnecessary follow-ups while preserving human ownership of product decisions.
+
+It uses interactive mock data to demonstrate the intended workflow, rather than live AI processing or integrations with external tools.
 
 ## Debrief
 
-- **What worked:** Starting from a simple prompt and build up on the initial prototype rather than being super detailed in the first prompt.
-- **What broke / felt like a toy:** I had still a confusion about the scope when I started the prototype, but due to timing I started anyway, and that led to a confusing prototype I needed to adjust multiple times.
-- **What I'd change next pass:** Definitely think more about defining the user and the goal ahead of starting the prototype.
+**1. What worked:** Starting with a simple prompt and progressively refining the initial prototype worked well. Rather than trying to define every detail upfront, an iterative approach allowed me to build on the initial output and refine the experience more effectively.
+
+**2. What broke / felt like a toy:** When I started building the prototype, I had not yet clearly defined the scope. Due to time constraints, I decided to proceed anyway, which resulted in a prototype that lacked focus and required several rounds of revisions. This reinforced the importance of having a clear product direction before starting the design process.
+
+**3. What I'd change next pass:** I would invest more time upfront in defining the target users, their needs, the problem to solve and the primary goal of the prototype. Having a clearer scope from the beginning would make the prototyping process more efficient, reduce unnecessary iterations and result in a more coherent user experience.
 

@@ -15,7 +15,7 @@ Juno can:
 - Identify duplicates and consolidate related requests into a single entry.
 - Categorise requests by type, such as bug, feature request, improvement or technical debt.
 - Assign a unique request ID to each entry for tracking purposes.
-- Suggest prioritisation (P0–P3) based on strategic alignment, customer impact, commercial value and technical constraints.
+- Suggest prioritisation (P0–P4) based on strategic alignment, customer impact, commercial value and technical constraints.
 - Provide prioritisation rationale, explaining why a request has been assigned a particular priority.
 - Rank requests in order of recommended priority.
 - Create and maintain a structured list in a shared dashboard, providing stakeholders with visibility into their requests and their status.
